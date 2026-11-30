@@ -1,0 +1,17 @@
+// Réglages de VS Code / VSCodium pour l'atelier, appliqués quand on ouvre le dossier atelier-tnah.
+// Ils désactivent l'assistance IA intégrée à l'éditeur : ici, on écrit son code soi-même.
+{
+    // Désactive et masque les fonctions IA intégrées (discussion, suggestions, agent) et les extensions Copilot.
+    "chat.disableAIFeatures": true,
+
+    // Par précaution, si le réglage ci-dessus ne suffit pas sur une version donnée :
+    // pas de suggestions Copilot en texte grisé, dans aucun langage…
+    "github.copilot.enable": { "*": false },
+    // … ni de « prochaine modification » proposée par Copilot…
+    "github.copilot.nextEditSuggestions.enabled": false,
+    // … ni de mode agent, qui modifie les fichiers à votre place.
+    "chat.agent.enabled": false,
+
+    // Aucune suggestion en texte grisé, quelle que soit l'extension qui la propose.
+    "editor.inlineSuggest.enabled": false
+}

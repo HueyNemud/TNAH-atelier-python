@@ -1,0 +1,15 @@
+# Environnements créés par uv sync
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Clés d'API personnelles : ne jamais les envoyer sur GitHub
+cles/
+.env
+*.env
+cle_*.txt
+clé_*.txt
+
+# Données produites pendant les séances
+seance-*/corpus.csv
+seance-*/mon_lot*.csv
