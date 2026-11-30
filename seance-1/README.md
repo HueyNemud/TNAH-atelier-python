@@ -23,15 +23,3 @@ seance-1/
 ├── utils.py           outils fournis (afficher le graphe d'une photo)
 └── assets/            images du notebook
 ```
-
-## À retenir
-
-| Notion | L'essentiel |
-|---|---|
-| ARK | identifiant unique et pérenne d'une ressource de la BnF (`ark:/12148/cb402758340`) |
-| Triplet | sujet – propriété – objet ; mis bout à bout, les triplets forment un graphe |
-| OEMI | œuvre → expression → manifestation → item (exemplaire) |
-| À la BnF | la notice décrit la manifestation (le tirage-type) ; tirages, microfilms et numérisations en sont les exemplaires ; dans data.bnf.fr, titre et date sont sur la manifestation, le photographe sur l'expression |
-| SPARQL | un patron de triplets à trous (`?variable`), `SELECT`, `PREFIX`, `OPTIONAL` |
-| API web | `requests.get(adresse, params={"query": …, "format": "json"})` → `.json()` → dictionnaires et listes |
-| pandas | `pd.DataFrame(liste de dictionnaires)`, `drop_duplicates`, `value_counts` |
