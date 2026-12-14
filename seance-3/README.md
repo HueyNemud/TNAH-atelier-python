@@ -2,7 +2,7 @@
 
 **Objectifs :**
 - Interroger un **modèle de langage** par son API, sans écrire sa **clé** dans le code.
-- Rédiger un ***prompt*** : rôle, tâche, règles, exemple.
+- Rédiger un ***prompt*** : rôle, tâche, règles, exemples.
 - Obtenir une réponse en **JSON** et la transformer en dictionnaire Python.
 - Traiter un tableau photo par photo, sans s'arrêter à la première erreur (`try` / `except`).
 - Passer du *notebook* au **script**.

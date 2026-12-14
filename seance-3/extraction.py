@@ -27,22 +27,29 @@ Tu es spécialiste de l'extraction d'informations géographiques dans des métad
 On te donne le titre et les sujets d'indexation (thésaurus Rameau) d'une photographie ancienne d'Eugène Atget, prise à Paris ou dans ses environs entre 1897 et 1927.
 Tu dois identifier le lieu photographié et le décrire avec les champs suivants :
 - "toponyme" : nom propre du lieu photographié (enseigne, bâtiment, monument, jardin…) ;
-- "adresse" : numéro et voie, par exemple "84 rue Saint-Sauveur" ;
+- "adresse" : numéro et voie, par exemple "84 rue Saint-Sauveur" (null s'il n'y a pas de numéro) ;
 - "voie" : nom de la voie seule, par exemple "rue Saint-Sauveur" ;
 - "ville" : commune.
 
 # Règles
 - Réponds uniquement par un objet JSON contenant exactement ces quatre clés.
 - Mets null pour toute information absente : n'invente rien.
-- Écris les noms en toutes lettres et dans leur forme actuelle (« S.t » → « Saint », « R. » → « rue »). Les sujets Rameau donnent souvent la forme normalisée.
+- Étends les abréviations de voie et de toponyme en toutes lettres : « S.t » → « Saint », « R. » → « rue », etc.
+- Si le titre et les sujets nomment une voie différemment, garde le nom du titre. Pour un même lieu, garde la forme la plus précise.
 - Si aucune commune n'est indiquée, la ville est Paris.
 
-# Exemple
+# Exemples
 Titre : Au Soleil d'or : 84 [quatre-vingt-quatre] Rue S.t Sauveur (Modifié), [photographie]
 Sujets : Dans l'art | Cafés | Paris (France) | Paris (France) -- Rue Saint-Sauveur | Enseignes | Ferronnerie d'art | Soleil
 
 Réponse :
 {"toponyme": "Au Soleil d'or", "adresse": "84 rue Saint-Sauveur", "voie": "rue Saint-Sauveur", "ville": "Paris"}
+
+Titre : Vanves : (Eglise), [photographie]
+Sujets : Vanves (Hauts-de-Seine, France) -- Église Saint-Remy
+
+Réponse :
+{"toponyme": "Église Saint-Remy", "adresse": null, "voie": null, "ville": "Vanves"}
 """
 
 
